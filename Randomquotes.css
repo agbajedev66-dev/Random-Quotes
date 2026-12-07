@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  background-color: #20293a;
+}
+
+.whole-card {
+  background-color: #4a5567;
+  background-image: url("assets/image/bg-image-random-quote.png") ;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size:contain;
+  overflow: hidden;
+  max-width: 300px;
+  min-height: 120px;
+/* padding: 12px 0px; */
+  border-radius: 12px;
+}
+
+.position{
+  padding: 0px 12px;
+  /* background-color: aquamarine; */
+}
+
+.quote-infos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0px;
+}
+
+.author-card {
+  color: #e3e8ef;
+  font-size: 16px;
+ 
+  padding-bottom: 6px;
+}
+
+
+.quote-category {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-i {
+  border-radius: 12px;
+  border: 1px solid #aeb0ff;
+  padding: 0px 6px;
+  color: #aeb0ff;
+    font-size: 10px;
+    font-weight:bold;
+
+}
+
+.info-ii {
+  border: 1px solid #aeb0ff;
+  border-radius: 12px;
+  padding: 0px 6px;
+  color: #aeb0ff;
+    font-size: 10px;
+    font-weight: bold;
+
+}
+
+.quote{
+  font-size: 16px;
+  font-weight: 500;
+    font-size: clamp(12px, 3vw, 15px);
+ text-align: center;
+padding-top: 8px;
+color:#e3e8ef;
+}
+.quote::before{
+  content:open-quote;
+}
+.quote::after{
+  content: close-quote;
+}
+
+
+.btns{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+}
+.random, .share{
+  background-color:#4a5567;
+  color:#e3e8ef;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: medium;
+  cursor: pointer;
+}
+
+
+
+
+/* .author-info {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  color: rgb(55, 65, 81);
+}
+
+.author-info a {
+  text-decoration: none;
+} */
